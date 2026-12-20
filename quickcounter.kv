@@ -1,0 +1,45 @@
+BoxLayout:
+    orientation: "vertical"
+    padding: dp(28)
+    spacing: dp(20)
+
+    Label:
+        text: "QUICK COUNTER"
+        font_size: sp(14)
+        color: 0.22, 0.74, 0.97, 1
+        size_hint_y: None
+        height: dp(36)
+
+    Label:
+        text: str(app.count)
+        font_size: sp(78)
+        bold: True
+        color: 0.92, 0.95, 0.98, 1
+
+    BoxLayout:
+        size_hint_y: None
+        height: dp(60)
+        spacing: dp(14)
+
+        Button:
+            text: "-"
+            font_size: sp(28)
+            background_normal: ""
+            background_color: 0.15, 0.21, 0.30, 1
+            on_release: app.decrement()
+
+        Button:
+            text: "+"
+            font_size: sp(28)
+            background_normal: ""
+            background_color: 1.0, 0.72, 0.30, 1
+            color: 0.15, 0.10, 0.0, 1
+            on_release: app.increment()
+
+    Button:
+        text: "Reset"
+        size_hint_y: None
+        height: dp(48)
+        background_normal: ""
+        background_color: 0.11, 0.16, 0.23, 1
+        on_release: app.reset()
